@@ -13,6 +13,7 @@ The system follows a modular architecture that integrates RGB features, texture 
 
 The project supports multiple industrial product categories and provides a structured pipeline for image preprocessing, feature extraction, anomaly detection, and result visualization.
 
+
 ✨ Key Features
 Multi-Feature Extraction: Extracts RGB, texture, edge, and deep features from input images.
 Feature Fusion Engine: Combines different feature representations for comprehensive image analysis.
@@ -23,39 +24,42 @@ Deep Feature Analysis: Incorporates deep feature extraction into the inspection 
 Modular Architecture: Each major functionality is implemented in a separate Python module.
 Graphical User Interface: Includes a GUI component for interacting with the application.
 Model Training: Provides a dedicated script for training models.
-🏗️ System Architecture
 
+
+🏗️ System Architecture
 FusionInspect AI follows a modular architecture in which different feature extraction techniques contribute to the overall inspection process.
 
-Workflow
-text
-             Input Product Image
-                     |
-                     v
-             Image Preprocessing
-                     |
-          +----------+----------+
-          |          |          |
-          v          v          v
-       RGB       Texture      Edge
-     Features    Features   Features
-          |          |          |
-          +----------+----------+
-                     |
-                     v
-               Deep Features
-                     |
-                     v
-               Feature Fusion
-                     |
-                     v
-              Anomaly Detection
-                     |
-                     v
-              Inspection Output
-                     |
-                     v
-             Defect Visualization
+## ⚙️ Workflow
+
+```text
+Input Product Image
+         |
+         v
+Image Preprocessing
+         |
++--------+---------+
+|        |         |
+v        v         v
+RGB    Texture    Edge
+Features Features Features
+|        |         |
++--------+---------+
+         |
+         v
+   Deep Features
+         |
+         v
+   Feature Fusion
+         |
+         v
+  Anomaly Detection
+         |
+         v
+  Inspection Output
+         |
+         v
+Defect Visualization
+```
 
 📸 Application Screenshots
 
@@ -93,8 +97,9 @@ Zipper	Zipper product images
 
 The dataset is organized to support image-based inspection and anomaly detection experiments across different product types.
 
-📁 Project Structure
-text
+## 📁 Project Structure
+
+```text
 FusionInspect-AI/
 │
 ├── core/
@@ -109,23 +114,20 @@ FusionInspect-AI/
 │   └── texture_features.py
 │
 ├── database/
-│
-├── dataset/
-│   ├── capsule/
-│   ├── grid/
-│   ├── pill/
-│   ├── screw/
-│   ├── tile/
-│   ├── toothbrush/
-│   ├── transistor/
-│   ├── utils/
-│   ├── wood/
-│   └── zipper/
+│   └── dataset/
+│       ├── capsule/
+│       ├── grid/
+│       ├── pill/
+│       ├── screw/
+│       ├── tile/
+│       ├── toothbrush/
+│       ├── transistor/
+│       ├── utils/
+│       ├── wood/
+│       └── zipper/
 │
 ├── gui/
-│
 ├── models/
-│
 ├── outputs/
 │
 ├── app.py
@@ -145,7 +147,8 @@ FusionInspect-AI/
 ├── sample.jpg
 ├── requirements.txt
 ├── license.txt
-└── readme.txt
+└── README.md
+```
 
 ⚙️ Core Modules
 Module	Functionality
