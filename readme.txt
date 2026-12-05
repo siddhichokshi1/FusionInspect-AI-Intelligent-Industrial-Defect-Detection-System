@@ -62,14 +62,13 @@ text
 This section showcases the actual application interface, inspection workflow, and defect detection results.
 
 1. Main Application Interface
-
-
+![Screenshot 1](Screenshot%202026-12-05%20133443.png)
 
 2. Input Product Image
-
+![Screenshot 2](Screenshot%202026-12-05%20133533.png)
 
 3. Defect Detection Results
-
+![Screenshot 3](Screenshot%202026-12-05%20133550.png)
 
 
 !Defect Detection Results
